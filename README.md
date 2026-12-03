@@ -111,4 +111,4 @@ Android's built-in `cmd location providers set-test-provider-location` omits `be
 
 ## License
 
-Licensed under the [MIT License](LICENSE). Third-party applications referenced by the provisioning scripts (such as Organic Maps and VLC) remain subject to their respective licenses.
+Licensed under the [Apache License, Version 2.0](LICENSE) — matching the AOSP, Cuttlefish, and COVESA/Kuksa ecosystem. Third-party applications referenced by the provisioning scripts (such as Organic Maps and VLC) remain subject to their respective licenses.
