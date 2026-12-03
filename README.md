@@ -106,3 +106,9 @@ Android's built-in `cmd location providers set-test-provider-location` omits `be
 - **Host:** macOS or Linux with `adb` (`platform-tools`), `ssh`/`scp`, and Python 3.9+.
 - **Target APKs** (not committed to Git; pass via `APK_DIR`): `organicmaps.apk`, `vlc-arm64.apk`, `NeurawinCarLauncherOverlay.apk`, `NeurawinCarSystemUIOverlay.apk`.
 - **Optional (to rebuild `mock_gps_injector.jar`):** JDK 11+ and Android SDK (`build-tools` `d8` + `android.jar`).
+
+---
+
+## License
+
+Licensed under the [Apache License, Version 2.0](LICENSE) — matching the AOSP, Cuttlefish, and COVESA/Kuksa ecosystem. Third-party applications referenced by the provisioning scripts (such as Organic Maps and VLC) remain subject to their respective licenses.
