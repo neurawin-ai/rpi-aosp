@@ -1,0 +1,9 @@
+service vendor.mock_gps /vendor/bin/sh /vendor/bin/mock_gps.sh
+    class late_start
+    user root
+    group root
+    seclabel u:r:su:s0
+    disabled
+
+on property:sys.boot_completed=1
+    start vendor.mock_gps

@@ -1,0 +1,13 @@
+service vendor.hdmi_resync /vendor/bin/sh /vendor/bin/hdmi_resync.sh
+    class late_start
+    user root
+    group root
+    seclabel u:r:su:s0
+    oneshot
+    disabled
+
+on property:init.svc.bootanim=running
+    start vendor.hdmi_resync
+
+on property:sys.boot_completed=1
+    start vendor.hdmi_resync
