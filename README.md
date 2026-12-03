@@ -1,4 +1,5 @@
 # rpi-aosp — NeuraWin Raspberry Pi 5 AOSP 17 Automotive Bench Scripts
+***Peter Winzell***
 
 Scripts, vendor init configs, benchmarks, and live turn-by-turn GPS simulation tools for bringing up **Android 17 Automotive (AAOS 17)** on **Raspberry Pi 5 (16 GB)** in two boot modes on the exact same hardware:
 
