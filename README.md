@@ -8,6 +8,9 @@ Scripts, vendor init configs, benchmarks, and live turn-by-turn GPS simulation t
 
 For full hardware wiring, Waveshare 12.3" (`1920×720`) notes, and side-by-side GPU/CPU/AudioFlinger benchmarks, see [docs/WAVESHARE_12_3_AOSP17_RPI5_SETUP.md](docs/WAVESHARE_12_3_AOSP17_RPI5_SETUP.md) and our published engineering post at [neurawin.net/blog/aosp17-cuttlefish-vs-bare-metal-rpi5/](https://neurawin.net/blog/aosp17-cuttlefish-vs-bare-metal-rpi5/).
 
+### Prebuilt AOSP 17 Images
+Prebuilt **AOSP 17 Automotive** images for both **Cuttlefish (`neurawin_fenrir`)** and **bare-metal Raspberry Pi 5 (`neurawin_garmr`)**—along with the NeuraWin AAOS RRO overlay APKs—are **available on request**. Contact [info@neurawin.net](mailto:info@neurawin.net) to request access.
+
 ---
 
 ## Repository Layout
